@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guestbook</title>
+  <!-- An inline favicon, so the browser stops asking for one. -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='14'>&#9997;</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <h1>Guestbook</h1>
+      <p class="lede">Sign the wall. Your message is sent to the server, which stores it for everyone.</p>
+    </header>
+
+    <section class="compose">
+      <input id="name" type="text" maxlength="40" placeholder="Your name" autocomplete="off">
+      <textarea id="text" maxlength="280" rows="3" placeholder="Leave a message"></textarea>
+      <div class="compose-row">
+        <span id="status" class="status"></span>
+        <button id="post">Post</button>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <section id="wall" class="wall" aria-live="polite">
+      <p class="empty" id="empty">No messages yet. Be the first.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
